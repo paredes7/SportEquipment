@@ -1,0 +1,4 @@
+APP_key para deployar
+
+PS C:\Users\Usuario\Desktop\carrito-compras-LIRT> php artisan key:generate --show
+base64:mD9pVXkT9Mk4SM+poYcr3eLMwx3EzG7i2uAYjDKEIYI=
